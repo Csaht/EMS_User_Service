@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:sqlserver://localhost:1433;encrypt=true;trustServerCertificate=true;databaseName=order_mgmt_db
+    url: jdbc:sqlserver://localhost:1433;encrypt=true;trustServerCertificate=true;databaseName=user_mgmt_db
     username: fashionUser
     password: fashion2k25
     driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
